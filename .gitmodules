@@ -47,6 +47,9 @@
 [submodule "pedtools"]
 	path = pedtools
 	url = https://github.com/magnusdv/pedtools
+[submodule "quickped"]
+	path = quickped
+	url = https://github.com/magnusdv/quickped
 [submodule "ribd"]
 	path = ribd
 	url = https://github.com/magnusdv/ribd
